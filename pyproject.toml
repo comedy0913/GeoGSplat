@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geogsplat"
+version = "0.1.0"
+description = "Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = {text = "Apache-2.0"}
+dependencies = [
+  "torch>=2.8,<2.9",
+  "numpy>=1.26,<2",
+  "einops>=0.8,<0.9",
+  "Pillow>=10,<12",
+  "safetensors>=0.4,<1",
+  "plyfile>=1.1,<2",
+  "gsplat==1.5.3",
+  "pytorch3d>=0.7.9,<0.8",
+  "scipy>=1.11,<2",
+]
+
+[tool.setuptools.packages.find]
+include = ["geogsplat*"]

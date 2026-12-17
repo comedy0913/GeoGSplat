@@ -1,0 +1,58 @@
+[
+  {
+    "id": "laughing_buddha",
+    "title": "Laughing Buddha",
+    "level": "Object-level",
+    "input_views": 4,
+    "directory": "laughing_buddha"
+  },
+  {
+    "id": "carved_dragon",
+    "title": "Carved Dragon",
+    "level": "Object-level",
+    "input_views": 4,
+    "directory": "carved_dragon"
+  },
+  {
+    "id": "plush_bird",
+    "title": "Plush Bird",
+    "level": "Object-level",
+    "input_views": 4,
+    "directory": "plush_bird"
+  },
+  {
+    "id": "kitchen",
+    "title": "Kitchen",
+    "level": "Scene-level",
+    "input_views": 4,
+    "directory": "kitchen"
+  },
+  {
+    "id": "blue_roof_church",
+    "title": "Blue-Roof Church",
+    "level": "Scene-level",
+    "input_views": 4,
+    "directory": "blue_roof_church"
+  },
+  {
+    "id": "scannet_kitchen",
+    "title": "Shared Kitchen",
+    "level": "Scene-level",
+    "input_views": 4,
+    "directory": "scannet_kitchen"
+  },
+  {
+    "id": "computer_lab",
+    "title": "Computer Lab",
+    "level": "Scene-level",
+    "input_views": 4,
+    "directory": "computer_lab"
+  },
+  {
+    "id": "ceiling_ducts",
+    "title": "Ceiling Ducts",
+    "level": "Scene-level",
+    "input_views": 4,
+    "directory": "ceiling_ducts"
+  }
+]

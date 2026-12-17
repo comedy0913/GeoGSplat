@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+checkpoints/
+outputs/
+validation/
+configs/source_revision.json
+*.safetensors
+.DS_Store

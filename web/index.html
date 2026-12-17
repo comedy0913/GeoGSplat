@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoGSplat Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/","@sparkjsdev/spark":"/vendor/spark.module.js"}}</script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>GeoGSplat</h1>
+      <p>Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting</p>
+    </header>
+    <div class="layout">
+      <div id="viewer" aria-label="Interactive reconstruction">
+        <p id="placeholder">Choose an example and run inference.</p>
+      </div>
+      <aside>
+        <label for="example">Example</label>
+        <select id="example" disabled></select>
+        <div id="inputs" class="images" aria-label="Input images"></div>
+        <button id="infer" disabled>Run inference</button>
+        <p id="status" role="status">Loading examples…</p>
+        <div class="controls">
+          <label for="display">Display</label>
+          <select id="display" disabled>
+            <option value="gaussians.ply">Gaussian splatting</option>
+            <option value="points.ply">Dense points</option>
+            <option value="centers.ply">Gaussian centers</option>
+          </select>
+          <label for="size">Point size</label>
+          <input id="size" type="range" min="0.001" max="0.025" value="0.006" step="0.001" disabled>
+          <button id="reset" disabled>Reset view</button>
+        </div>
+        <section id="renders" hidden>
+          <h2>Rendered views</h2>
+          <div class="images"></div>
+        </section>
+        <div id="downloads" hidden>
+          <a data-file="gaussians.ply" download>Gaussian PLY</a>
+          <a data-file="points.ply" download>Dense points PLY</a>
+          <a data-file="centers.ply" download>Centers PLY</a>
+          <a data-file="prediction.npz" download>Prediction NPZ</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

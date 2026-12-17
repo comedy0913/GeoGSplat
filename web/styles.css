@@ -1,0 +1,30 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #11151e; color: #edf2fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1440px; margin: auto; padding: 1.4rem clamp(1rem, 3vw, 2.5rem); }
+h1 { margin: 0; font-size: 2rem; }
+header p { color: #b7c3d6; margin: .25rem 0 1.4rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 360px); gap: 1rem; }
+#viewer, aside { background: #19212e; border: 1px solid #354153; border-radius: .75rem; }
+#viewer { position: relative; min-height: min(72vh, 840px); overflow: hidden; }
+#viewer canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
+#placeholder { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; margin: 0; padding: 1rem; text-align: center; color: #b7c3d6; pointer-events: none; }
+aside { padding: .9rem; align-self: start; }
+label, h2 { font-size: .88rem; font-weight: 650; }
+label, select { display: block; }
+select, button { font: inherit; background: #263345; color: inherit; border: 1px solid #526178; border-radius: .35rem; padding: .45rem .6rem; }
+select { width: 100%; margin-top: .25rem; }
+button { cursor: pointer; }
+button:disabled, select:disabled { opacity: .6; cursor: default; }
+#infer { width: 100%; background: #126858; border-color: #39a18a; margin-top: .8rem; font-weight: 650; }
+#status { min-height: 1.3rem; font-size: .88rem; color: #c3d3ea; }
+.images { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .3rem; margin-top: .55rem; }
+.images img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .25rem; }
+#renders .images { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.controls { display: grid; gap: .3rem; }
+#size { width: 100%; }
+#reset { justify-self: start; }
+#downloads:not([hidden]) { display: flex; flex-wrap: wrap; gap: .5rem .85rem; margin-top: .8rem; }
+#downloads a { color: #9de0d4; font-size: .85rem; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) { .layout { grid-template-columns: minmax(0, 1fr); } #viewer { min-height: 52vh; } }
